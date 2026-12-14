@@ -7,8 +7,8 @@
 **The live OBS broadcast overlay for the Jev Factorio stream —
 captured exactly as deployed, and traced back to its source.**
 
-[![Deployed: 761ffc8](https://img.shields.io/badge/Deployed-761ffc8-F386A1?style=flat-square&labelColor=1E1E1E)](https://github.com/jevplays-games/jev-factorio-agent/commit/761ffc8)
-[![Upstream: jev-factorio-agent](https://img.shields.io/badge/Upstream-jev--factorio--agent-F386A1?style=flat-square&labelColor=1E1E1E)](https://github.com/jevplays-games/jev-factorio-agent)
+[![Deployed: 761ffc8](https://img.shields.io/badge/Deployed-761ffc8-F386A1?style=flat-square&labelColor=1E1E1E)](https://github.com/jevplay-games/jev-factorio-agent/commit/761ffc8)
+[![Upstream: jev-factorio-agent](https://img.shields.io/badge/Upstream-jev--factorio--agent-F386A1?style=flat-square&labelColor=1E1E1E)](https://github.com/jevplay-games/jev-factorio-agent)
 [![Factorio: 2.0.77](https://img.shields.io/badge/Factorio-2.0.77-F386A1?style=flat-square&labelColor=1E1E1E)](#the-current-run)
 [![Runtime: Python stdlib only](https://img.shields.io/badge/Python-stdlib_only-F386A1?style=flat-square&labelColor=1E1E1E&logo=python&logoColor=white)](#running-the-overlay-locally)
 [![License: MIT](https://img.shields.io/badge/License-MIT-DEDEDE?style=flat-square&labelColor=1E1E1E)](LICENSE)
@@ -38,11 +38,11 @@ on the left combines verified controller goals and research milestones.*
 This is a **snapshot of a live deployment**, not an actively developed source tree. Every path
 mirrors the live filesystem it was captured from: `obs-production/` is the OBS VM
 (`/etc`, `/opt`, `/home/ubuntu`), and `train/` is the Train host (`~completetrain`). Code changes
-happen upstream in [`jevplays-games/jev-factorio-agent`](https://github.com/jevplays-games/jev-factorio-agent)
+happen upstream in [`jevplay-games/jev-factorio-agent`](https://github.com/jevplay-games/jev-factorio-agent)
 (`src/jev_factorio/`); this repo records **what is actually deployed and where it came from**.
 
 The current deployment is jev-factorio-agent
-[`761ffc8`](https://github.com/jevplays-games/jev-factorio-agent/commit/761ffc8),
+[`761ffc8`](https://github.com/jevplay-games/jev-factorio-agent/commit/761ffc8),
 live since **2026-09-27 02:09Z**.
 
 ## Where everything came from
@@ -127,7 +127,7 @@ Without `--icon-dir`, inventory slots and events show item names instead of icon
 **Current, from 2026-09-27 02:09Z:** `jev_factorio/` is an exact copy of
 `src/jev_factorio/{__init__,dashboard,dashboard_mission,research_catalog}.py` and
 `dashboard_assets/` at
-[`761ffc8`](https://github.com/jevplays-games/jev-factorio-agent/commit/761ffc8).
+[`761ffc8`](https://github.com/jevplay-games/jev-factorio-agent/commit/761ffc8).
 It adds four PRs to `16ab385`:
 
 | PR | What it changed |
@@ -162,7 +162,7 @@ was hashed and matched to the upstream repo's history
 (`src/jev_factorio/dashboard.py` and `dashboard_assets/`):
 
 - `dashboard.py`, `app.js`, `index.html` and `factory-steel.png` are byte-identical to commit
-  [`d02486c`](https://github.com/jevplays-games/jev-factorio-agent/commit/d02486c3612381927bd77c443c49f3bd8d3f5231)
+  [`d02486c`](https://github.com/jevplay-games/jev-factorio-agent/commit/d02486c3612381927bd77c443c49f3bd8d3f5231)
   ("Hide scrollbar chrome in OBS dashboard compositions", 2026-09-23).
 - `styles.css` has the same rules as `d02486c`, but the scrollbar-hiding block is appended at
   the end of the file instead of sitting mid-file. It was hot-patched before that commit.
@@ -223,7 +223,7 @@ assets/           README banner and social preview, with HTML sources and fonts 
 ## Contributing
 
 Code changes belong upstream in
-[`jevplays-games/jev-factorio-agent`](https://github.com/jevplays-games/jev-factorio-agent).
+[`jevplay-games/jev-factorio-agent`](https://github.com/jevplay-games/jev-factorio-agent).
 This repo only changes when the live deployment does, so the snapshot stays byte-faithful.
 
 ---
